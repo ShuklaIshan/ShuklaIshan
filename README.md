@@ -1,24 +1,113 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:1d4ed8,100:0f766e&height=180&section=header&text=Ishan%20Shukla&desc=Software%20Development%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20AI&fontColor=ffffff&fontSize=80&descSize=22&fontAlignY=38&descAlignY=60" alt="Banner" />
+</div>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ishan-shukla-4b56a0312/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shuklaishan077@gmail.com) 
+<br />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=flat&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=flat&logo=jinja&logoColor=black) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=flat&logo=jinja&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=flat&logo=streamlit&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ShuklaIshan&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ShuklaIshan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ShuklaIshan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=4b86f7&center=true&vCenter=true&width=600&lines=Between%20ideas%20and%20implementation;Curiosity%20meets%20engineering;Inspired%20by%20the%20impossible" alt="Typing SVG" />
+  </a>
+</div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ShuklaIshan&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<br />
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## About Me
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ShuklaIshan&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I'm an Electronics and Communication Engineering undergraduate at BIT Mesra, with a growing passion for Software Development, Machine Learning and Artificial Intelligence.
 
----
-[![](https://komarev.com/ghpvc/?username=ShuklaIshan&icon=0&color=0)](https://visitcount.itsvg.in)
+I enjoy exploring how things work, solving problems and turning ideas into practical solutions. From writing algorithms and developing applications to experimenting with machine learning models and building robotics projects, I'm always looking for something new to learn and create.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I believe good engineering goes beyond knowing the tools — it's about curiosity, problem-solving and the willingness to keep figuring things out. Always learning, always building, and always looking for the next challenge.
+
+- <img src="https://api.iconify.design/lucide/telescope.svg?color=%230d1117" width="16" height="16" style="vertical-align: -3px;" /> I’m currently working on **Network Security System (MLOps Project)**
+- <img src="https://api.iconify.design/lucide/sprout.svg?color=%230d1117" width="16" height="16" style="vertical-align: -3px;" /> I’m currently learning **Generative AI and Agentic AI**
+- <img src="https://api.iconify.design/lucide/message-square.svg?color=%230d1117" width="16" height="16" style="vertical-align: -3px;" /> Ask me about **DSA, Machine Learning and AI**
+
+
+<br />
+
+## Technical Skills
+
+### Languages & Tools
+
+<div align="left">
+  <img src="https://img.shields.io/badge/-Docker-1f6feb?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/-AWS-1f6feb?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/-GitHub%20Actions-1f6feb?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/-Python-1f6feb?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/-Node.js-1f6feb?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/-JavaScript-1f6feb?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/-HTML5-1f6feb?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/-CSS3-1f6feb?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/-Tailwind%20CSS-1f6feb?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/-C%2B%2B-1f6feb?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/-MongoDB-1f6feb?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/-Flask-1f6feb?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/-Git-1f6feb?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/-FastAPI-1f6feb?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/-Pandas-1f6feb?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/-NumPy-1f6feb?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/-MySQL-1f6feb?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/-SQLite-1f6feb?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/-Microsoft%20Azure-1f6feb?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
+</div>
+
+
+<br />
+
+## GitHub Statistics
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=ShuklaIshan&color=60a5fa&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <br /><br />
+  <img src="https://github-readme-stats.vercel.app/api?username=ShuklaIshan&show_icons=true&bg_color=0f172a&title_color=60a5fa&text_color=e2e8f0&icon_color=2dd4bf&border_color=334155" alt="ShuklaIshan's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShuklaIshan&layout=compact&bg_color=0f172a&title_color=60a5fa&text_color=e2e8f0&icon_color=2dd4bf&border_color=334155" alt="Top Languages" />
+</div>
+
+
+<br />
+
+## Featured Projects
+
+<div align="center">
+  <a href="https://github.com/ShuklaIshan/PotHole-Detection">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ShuklaIshan&repo=PotHole-Detection&bg_color=0f172a&title_color=60a5fa&text_color=e2e8f0&icon_color=2dd4bf&border_color=334155" width="400" />
+  </a>
+  <a href="https://github.com/ShuklaIshan/Football-Analytics-Platform">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ShuklaIshan&repo=Football-Analytics-Platform&bg_color=0f172a&title_color=60a5fa&text_color=e2e8f0&icon_color=2dd4bf&border_color=334155" width="400" />
+  </a>
+</div>
+
+
+<br />
+
+## Activity Graph
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ShuklaIshan&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ShuklaIshan&bg_color=ffffff&color=24292e&line=24292e&point=24292e&area=true&hide_border=true" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShuklaIshan&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <!-- Note: The Pacman animation requires setting up the abozanona/pacman-contribution-graph Action. -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShuklaIshan/ShuklaIshan/output/pacman-contribution-graph-dark.svg" />
+    <img src="https://raw.githubusercontent.com/ShuklaIshan/ShuklaIshan/output/pacman-contribution-graph.svg" alt="Pacman Animation" />
+  </picture>
+</div>
+
+<br />
+
+## Connect With Me
+
+<p align="left">
+  <a href="ShuklaIshan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/ishan-shukla-4b56a0312/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:shuklaishan077@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
