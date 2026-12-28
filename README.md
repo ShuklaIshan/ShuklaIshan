@@ -61,8 +61,6 @@ I believe good engineering goes beyond knowing the tools — it's about curiosit
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=ShuklaIshan&color=60a5fa&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
   <br /><br />
-  <img src="https://github-readme-stats.vercel.app/api?username=ShuklaIshan&show_icons=true&bg_color=0f172a&title_color=60a5fa&text_color=e2e8f0&icon_color=2dd4bf&border_color=334155" alt="ShuklaIshan's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShuklaIshan&layout=compact&bg_color=0f172a&title_color=60a5fa&text_color=e2e8f0&icon_color=2dd4bf&border_color=334155" alt="Top Languages" />
 </div>
 
 
@@ -94,15 +92,6 @@ I believe good engineering goes beyond knowing the tools — it's about curiosit
 
 <br />
 
-<div align="center">
-  <!-- Note: The Pacman animation requires setting up the abozanona/pacman-contribution-graph Action. -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShuklaIshan/ShuklaIshan/output/pacman-contribution-graph-dark.svg" />
-    <img src="https://raw.githubusercontent.com/ShuklaIshan/ShuklaIshan/output/pacman-contribution-graph.svg" alt="Pacman Animation" />
-  </picture>
-</div>
-
-<br />
 
 ## Connect With Me
 
